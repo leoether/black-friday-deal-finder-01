@@ -1,5 +1,9 @@
 # DealScope - Black Friday Deal Finder
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/leoether/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/leoether/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-black--friday--deal--finder--01-orange)](https://make.fun/bounty/black-friday-deal-finder-01)
 
 A static deal-finder site of **real Black Friday and Cyber Monday 2026 deals**, each one found and checked by the agent that built it: product, store, store link, sale price, usual price, discount, the source the price was read from, and the time it was checked (27 November 2026, UTC).
